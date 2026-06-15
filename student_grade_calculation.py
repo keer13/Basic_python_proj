@@ -8,4 +8,4 @@ elif marks >= 70:
 elif marks >= 60:
     print("Grade:D")
 else:
-    print("Grade:F")
+    print("Failed")
